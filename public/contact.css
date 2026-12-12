@@ -95,7 +95,7 @@
     min-height: 3.25rem;
     margin: 0;
     border: 1px solid var(--pico-primary);
-    border-radius: 999rem;
+    border-radius: 0;
     color: var(--pico-primary-inverse);
     background: var(--pico-primary);
     font-family: inherit;

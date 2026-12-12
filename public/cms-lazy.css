@@ -133,7 +133,7 @@ dialog.search .result-title {
     color: var(--pico-contrast);
     font-family: var(--pico-font-family-display);
     font-size: 1.2rem;
-    font-weight: 500;
+    font-weight: 400;
 }
 
 dialog.search .result-content {
@@ -162,7 +162,7 @@ dialog.search .load-more {
 blockquote {
     padding-block: 0.25rem;
     border-inline-start: 1px solid var(--pico-primary);
-    font-family: Georgia, 'Times New Roman', serif;
+    font-family: var(--pico-font-family-display);
     font-size: 1.35rem;
     font-style: italic;
 }
@@ -182,13 +182,13 @@ pre:has(> code) {
     background: var(--pico-code-background-color);
 }
 
-/* Footer: navy night under a fine lemon double rule */
+/* Footer: espresso under a fine gold double rule */
 
 footer.cms-content {
     position: relative;
     margin-top: 0;
-    color: #DCE4FB;
-    background: #14286B;
+    color: #D9CDBB;
+    background: #2B231D;
 }
 
 footer.cms-content::before {
@@ -197,7 +197,7 @@ footer.cms-content::before {
     inset-inline: 0;
     top: 0.75rem;
     height: 4px;
-    border-block: 1px solid #F7D54A;
+    border-block: 1px solid #C9A96E;
 }
 
 footer.cms-content > div,
@@ -211,7 +211,7 @@ footer.cms-content .container {
 }
 
 footer.cms-content :is(h2, h3) {
-    color: #FFFFFF;
+    color: #F6EFE3;
 }
 
 footer.cms-content h2 {
@@ -221,9 +221,9 @@ footer.cms-content h2 {
 
 footer.cms-content .container > h2::after {
     background:
-        radial-gradient(circle closest-side, #14286B 55%, #F7D54A 60% 80%, #00000000 88%) 50% 50% / 0.625rem 0.625rem no-repeat,
-        linear-gradient(#F7D54A, #F7D54A) 0 50% / calc(50% - 0.625rem) 1px no-repeat,
-        linear-gradient(#F7D54A, #F7D54A) 100% 50% / calc(50% - 0.625rem) 1px no-repeat;
+        radial-gradient(circle closest-side, #2B231D 55%, #C9A96E 60% 80%, #00000000 88%) 50% 50% / 0.625rem 0.625rem no-repeat,
+        linear-gradient(#C9A96E, #C9A96E) 0 50% / calc(50% - 0.625rem) 1px no-repeat,
+        linear-gradient(#C9A96E, #C9A96E) 100% 50% / calc(50% - 0.625rem) 1px no-repeat;
 }
 
 footer.cms-content h3 {
@@ -240,7 +240,7 @@ footer.cms-content .cards .card-list .card-item:hover {
     padding: 0;
     border: 0;
     box-shadow: none;
-    color: #DCE4FB;
+    color: #D9CDBB;
     background: transparent;
     text-align: start;
     transform: none;
@@ -253,15 +253,15 @@ footer.cms-content .cards .card-text {
 
 footer.cms-content .cards .cms-text,
 footer.cms-content .cards .cms-text :is(p, li) {
-    color: #DCE4FB;
+    color: #D9CDBB;
 }
 
 footer.cms-content .cards .title {
     display: block;
     margin-bottom: 1rem;
     padding-bottom: 0.75rem;
-    border-bottom: 1px solid #FFFFFF33;
-    color: #F7D54A;
+    border-bottom: 1px solid #F6EFE326;
+    color: #C9A96E;
     font-family: var(--pico-font-family-sans-serif);
     font-size: 0.75rem;
     font-weight: 600;
@@ -288,21 +288,21 @@ footer.cms-content a,
 footer.cms-content a:visited {
     display: inline-block;
     padding-block: 0.25rem;
-    color: #FFFFFF;
+    color: #F6EFE3;
     text-decoration: none;
 }
 
 footer.cms-content a:hover,
 footer.cms-content a:focus-visible {
-    color: #FFFFFF;
-    text-decoration: underline 1px #F7D54A;
+    color: #F6EFE3;
+    text-decoration: underline 1px #C9A96E;
     text-underline-offset: 0.3em;
 }
 
 footer.bottom {
     margin: 0;
-    color: #B8C4EC;
-    background: #0E1D52;
+    color: #B3A592;
+    background: #211B16;
     font-size: 0.75rem;
     font-weight: 600;
     letter-spacing: 0.14em;

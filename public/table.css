@@ -52,7 +52,7 @@
 
 .table-col.td:last-child:not(:first-child) {
     color: var(--pico-contrast);
-    font-family: Georgia, 'Times New Roman', serif;
+    font-family: var(--pico-font-family-display);
     font-size: 1.2rem;
     font-style: italic;
 }

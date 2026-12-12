@@ -1,5 +1,5 @@
 /**
- * Feast Theme - Pricing as finely bordered cards, the highlighted one in cobalt
+ * Feast Theme - Pricing as finely bordered cards, the highlighted one in espresso with a gold frame
  * @license MIT, https://opensource.org/license/MIT
  */
 
@@ -34,22 +34,22 @@
     text-align: center;
 }
 
-/* The highlighted package inverts to cobalt with white text */
+/* The highlighted package inverts to espresso with ivory text */
 .pricing-item.highlight {
-    --pico-color: #FFFFFF;
-    --pico-muted-color: #DCE4FB;
-    --pico-muted-border-color: #FFFFFF4D;
-    --pico-contrast: #FFFFFF;
-    --pico-h3-color: #FFFFFF;
-    border-color: #1E44B8;
-    outline: 1px solid #FFFFFF80;
+    --pico-color: #F6EFE3;
+    --pico-muted-color: #D9CDBB;
+    --pico-muted-border-color: #C9A96E4D;
+    --pico-contrast: #F6EFE3;
+    --pico-h3-color: #F6EFE3;
+    border-color: #2F2620;
+    outline: 1px solid #C9A96E;
     outline-offset: -0.5rem;
-    color: #FFFFFF;
-    background: #1E44B8;
+    color: #F6EFE3;
+    background: #2F2620;
 }
 
 .pricing-item.highlight .name {
-    color: #FFFFFF;
+    color: #F6EFE3;
 }
 
 .pricing-item .badge {
@@ -58,9 +58,9 @@
     inset-inline-start: 50%;
     z-index: 2;
     padding: 0.35rem 1rem;
-    border-radius: 999rem;
-    color: #14286B;
-    background: #F7D54A;
+    border-radius: 0;
+    color: #2F2620;
+    background: #C9A96E;
     font-size: 0.7rem;
     font-weight: 600;
     letter-spacing: 0.14em;
@@ -139,7 +139,7 @@
 .pricing-header .price .amount {
     font-family: var(--pico-font-family-display);
     font-size: clamp(2.25rem, 3.5vw, 2.75rem);
-    font-weight: 500;
+    font-weight: 400;
     letter-spacing: -0.01em;
 }
 
@@ -207,9 +207,9 @@
 
 .pricing-item.highlight > .btn,
 .pricing-item.highlight > form .btn {
-    border-color: #F7D54A;
-    color: #14286B;
-    background: #F7D54A;
+    border-color: #C9A96E;
+    color: #2F2620;
+    background: #C9A96E;
 }
 
 .pricing-item > .btn:hover,
@@ -221,7 +221,7 @@
 
 .pricing-item.highlight > .btn:hover,
 .pricing-item.highlight > form .btn:hover {
-    border-color: #FFFFFF;
-    color: #14286B;
-    background: #FFFFFF;
+    border-color: #F6EFE3;
+    color: #2F2620;
+    background: #F6EFE3;
 }

@@ -553,14 +553,14 @@ class FeastDemo extends AbstractDemo
             $svg = <<<'SVG'
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 92" role="img" aria-labelledby="title desc">
   <title id="title">Tafel &amp; Thyme logo</title>
-  <desc id="desc">Tafel &amp; Thyme wordmark in light and italic type beside a finely drawn lemon slice</desc>
-  <style>@media (prefers-color-scheme: dark) { .ink { fill: #FFFFFF } .amp { fill: #93ACFF } .tag { fill: #F7D54A } .rind { stroke: #93ACFF } }</style>
+  <desc id="desc">Tafel &amp; Thyme serif wordmark beside a monogram in a fine double gold ring</desc>
+  <style>@media (prefers-color-scheme: dark) { .ink { fill: #F6EFE3 } .gold { fill: #D4B57A } .ring { stroke: #D4B57A } }</style>
   <g fill="none" fill-rule="evenodd">
-    <circle class="rind" cx="40" cy="46" r="34" stroke="#1E44B8" stroke-width="1.5"/>
-    <circle cx="40" cy="46" r="29" fill="#F7D54A"/>
-    <path d="M11 46h58M40 17v58M19.5 25.5l41 41M60.5 25.5l-41 41" stroke="#FFFFFF" stroke-width="1.5"/>
-    <text x="90" y="56" font-size="36"><tspan class="ink" fill="#14286B" font-family="Futura, Century Gothic, URW Gothic, Trebuchet MS, sans-serif" font-weight="500" letter-spacing="-0.5">Tafel</tspan><tspan class="amp" fill="#1E44B8" font-family="Georgia, Times New Roman, serif" font-style="italic"> &amp; Thyme</tspan></text>
-    <text class="tag" x="92" y="78" fill="#1E44B8" font-family="Gill Sans, Trebuchet MS, sans-serif" font-size="11" font-weight="600" letter-spacing="4.5">EVENT CATERING · MUNICH</text>
+    <circle class="ring" cx="40" cy="46" r="34" stroke="#A8854A" stroke-width="1"/>
+    <circle class="ring" cx="40" cy="46" r="30" stroke="#A8854A" stroke-width="0.5"/>
+    <text class="gold" x="40" y="54" fill="#8A6A30" font-family="Didot, Bodoni 72, Georgia, Times New Roman, serif" font-size="24" font-style="italic" text-anchor="middle">T&amp;T</text>
+    <text x="90" y="56" font-size="36" font-family="Didot, Bodoni 72, Georgia, Times New Roman, serif"><tspan class="ink" fill="#2F2620">Tafel</tspan><tspan class="gold" fill="#8A6A30" font-style="italic"> &amp; Thyme</tspan></text>
+    <text class="gold" x="92" y="78" fill="#8A6A30" font-family="Gill Sans, Trebuchet MS, sans-serif" font-size="11" font-weight="600" letter-spacing="4.5">EVENT CATERING · MUNICH</text>
   </g>
 </svg>
 SVG;
@@ -569,7 +569,7 @@ SVG;
                 $svg,
                 'tafel-thyme-logo.svg',
                 'Tafel & Thyme logo',
-                'Tafel & Thyme wordmark in light and italic type beside a finely drawn lemon slice',
+                'Tafel & Thyme serif wordmark beside a monogram in a fine double gold ring',
                 true,
             );
         }

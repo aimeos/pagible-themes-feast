@@ -1,6 +1,6 @@
 # Feast Theme
 
-Elegant event catering design with fine double lines and frames, pinstriped sections, a full width hero photo, menu cards and dietary markers for [PagibleAI CMS](https://pagible.com).
+Elegant wedding and event catering design in ivory, champagne and antique gold with serif headlines, fine double lines and frames, pinstriped sections, a full width hero photo, menu cards and dietary markers for [PagibleAI CMS](https://pagible.com).
 
 This package is part of the [PagibleAI CMS monorepo](https://github.com/aimeos/pagible).
 
@@ -15,11 +15,11 @@ Select *Feast* as **Theme** in the page properties of the root page; new subpage
 
 ## Design
 
-- **Style**: A fine printed menu card with hairline borders, inner double frames, pinstriped sections and a single lemon bead as ornament
-- **Palette**: White (`#FFFFFF`), cobalt (`#1E44B8`), lemon (`#F7D54A`) and navy (`#14286B`); dark mode turns into deep navy
-- **Typography**: Light geometric sans headlines mixed with italic serif accents and small letterspaced uppercase labels
+- **Style**: A fine printed menu card with hairline borders, inner double frames, pinstriped sections and a single champagne bead as ornament
+- **Palette**: Ivory (`#FBF8F2`), beige (`#F3ECE0`), champagne (`#D9C49F`), antique gold (`#8A6A30`) and espresso (`#2F2620`); dark mode turns into a candlelit espresso
+- **Typography**: Classic Didone serif headlines with italic gold accents and small letterspaced uppercase labels
 - **Header**: Sticky header with a fine double rule, letterspaced uppercase menu, phone link and an outlined last menu item
-- **Elements**: Full width hero photo with a framed text card, double framed course menu cards with outlined diet badges, bordered pricing packages, timelines with double rings, a framed lemon call to action on cobalt pinstripes and a navy footer
+- **Elements**: Full width hero photo with a framed text card, double framed course menu cards with outlined diet badges, bordered pricing packages, timelines with double rings, a framed ivory call to action on champagne gold pinstripes and an espresso footer
 - **Motion**: Gentle image zooms only with `prefers-reduced-motion: no-preference`
 - **CSS framework**: Pico CSS with `--pico-*` custom property overrides
 
@@ -62,14 +62,14 @@ Theme colors and properties can be customized in the admin panel:
 
 | Property | Default | Description |
 |----------|---------|-------------|
-| `--pico-color` | `#22305F` | Body text color |
-| `--pico-background-color` | `#FFFFFF` | Page background (white) |
-| `--pico-contrast` | `#14286B` | Navy for headlines and dark text |
-| `--pico-primary` | `#1E44B8` | Primary accent (cobalt) |
-| `--pico-secondary` | `#F7D54A` | Secondary accent (lemon) for badges, ornaments and hover states |
+| `--pico-color` | `#4A4038` | Body text color |
+| `--pico-background-color` | `#FBF8F2` | Page background (ivory) |
+| `--pico-contrast` | `#2F2620` | Espresso for headlines and dark text |
+| `--pico-primary` | `#8A6A30` | Primary accent (antique gold) |
+| `--pico-secondary` | `#D9C49F` | Secondary accent (champagne) for badges, ornaments and hover states |
 | `--pico-border-radius` | `0` | Base border radius |
 | `--pico-font-family-sans-serif` | `'Gill Sans', 'Gill Sans MT', Seravek, …` | Body font stack |
-| `--pico-font-family-display` | `Futura, 'Futura PT', 'Century Gothic', …` | Headline font stack |
+| `--pico-font-family-display` | `Didot, 'Bodoni 72', 'Bodoni MT', …` | Headline font stack |
 
 Further `--pico-*` variables (hover colors, selection color, dark mode colors, …) are available in the admin panel.
 

@@ -1,6 +1,6 @@
 ---
 name: feast
-description: Elegant event catering design with white, cobalt and lemon colors, light geometric sans headlines with italic serif accents, fine double lines and frames, pinstriped sections, a full width hero photo, menu cards and dietary markers.
+description: Elegant wedding and event catering design with ivory, champagne and antique gold colors, classic Didone serif headlines with italic accents, fine double lines and frames, pinstriped sections, a full width hero photo, menu cards and dietary markers.
 license: MIT
 metadata:
   author: Aimeos
@@ -10,7 +10,7 @@ metadata:
 
 ## Direction
 
-Feast looks like a printed menu card at a fine summer wedding: white linen, cobalt hairlines and a single lemon accent. It should feel elegant, calm and trustworthy, and answer three questions fast: what we serve, for which occasions and how to request a proposal.
+Feast looks like a printed menu card at a fine summer wedding: ivory linen, antique gold hairlines and champagne accents. It should feel elegant, calm and trustworthy, and answer three questions fast: what we serve, for which occasions and how to request a proposal.
 
 ## Sources of truth
 
@@ -21,27 +21,27 @@ Feast looks like a printed menu card at a fine summer wedding: white linen, coba
 
 ## Visual language
 
-- Background: white `#FFFFFF`, every second section on pale blue with fine vertical pinstripes (`repeating-linear-gradient`, 1px lines every 1.25rem) between 1px rules.
-- Accents: cobalt `#1E44B8` for actions, links, lines and italic accents, lemon `#F7D54A` only for the bead of the headline ornament, the call to action card, badges and hover states. Never use lemon as text color on white.
-- Lines: only 1px borders, no rounded corners (`--pico-border-radius: 0`) except pill buttons and badges. Inner frames use `outline` with a negative `outline-offset`, rings use `3px double` borders.
-- Display typography: light geometric sans (`--pico-font-family-display`, weight 500) mixed with italic Georgia for `em` accents; labels in small, widely letterspaced uppercase (weight 600, 0.14–0.2em).
-- Ornaments: two hairlines with a small lemon bead below section headlines, short 1px rules before eyebrows and as list markers.
-- Buttons: cobalt pills with 1px borders turning lemon on hover.
-- Footer stays navy with a lemon double rule and the call to action stays a framed lemon card on cobalt pinstripes in both color modes.
-- Dark mode: deep navy background, light blue text and lines, lemon stays lemon.
+- Background: ivory `#FBF8F2`, every second section on beige with fine vertical pinstripes (`repeating-linear-gradient`, 1px lines every 1.25rem) between 1px rules.
+- Accents: antique gold `#8A6A30` for actions, links, lines and italic accents, champagne `#D9C49F` only for the bead of the headline ornament and hover states, espresso `#2F2620` for headlines. Never use champagne as text color on ivory.
+- Lines: only 1px borders, no rounded corners (`--pico-border-radius: 0`), also for buttons and badges. Inner frames use `outline` with a negative `outline-offset`, rings use `3px double` borders.
+- Display typography: Didone serif (`--pico-font-family-display`, Didot/Bodoni with Georgia fallback, weight 400) with italic gold `em` accents; labels in small, widely letterspaced uppercase (weight 600, 0.14–0.2em).
+- Ornaments: two hairlines with a small champagne bead below section headlines, short 1px rules before eyebrows and as list markers.
+- Buttons: rectangular gold buttons with 1px borders turning champagne on hover.
+- Footer stays espresso with a gold double rule and the call to action stays a framed ivory card on champagne gold pinstripes in both color modes.
+- Dark mode is candlelit: deep espresso background, warm ivory text and soft gold lines.
 
 ## Components
 
-- Header: logo with a finely drawn lemon slice, letterspaced uppercase menu with a hairline underline on hover, outlined last menu item, double rule below.
-- Hero: photo across the full width with a white text card framed by an inner hairline and a letterspaced eyebrow after a short rule; on mobile the card overlaps the photo.
-- Menus: `feast::menu` cards with a double frame, course names between hairlines and outlined diet badges; pricing items as bordered cards, the highlighted one in cobalt with an inner frame and a lemon badge on its top edge.
+- Header: logo with a monogram in a fine double gold ring, letterspaced uppercase menu with a hairline underline on hover, outlined last menu item, double rule below.
+- Hero: photo across the full width with an ivory text card framed by an inner hairline and a letterspaced eyebrow after a short rule; on mobile the card overlaps the photo.
+- Menus: `feast::menu` cards with a double frame, course names between hairlines and outlined diet badges; pricing items as bordered cards, the highlighted one in espresso with a gold inner frame and a gold badge on its top edge.
 - Events: timeline with numbers in double rings joined by hairlines, contact form as a bordered card.
 - Figures: numbers in double rings. Testimonials: bordered cards with a serif quote mark. Images in image-text elements get an offset hairline frame.
 
 ## Implementation rules
 
 - Keep all feast-specific PHP, Blade, CSS, translations, tests and schema entries in `themes/feast`.
-- Use the `--pico-*` variables for colors; literal colors only for the always-navy footer, the call to action and the highlighted pricing item.
+- Use the `--pico-*` variables for colors; literal colors only for the always-espresso footer, the call to action and the highlighted pricing item.
 - Translate all frontend and admin strings; the diet abbreviations V, VG and GF stay unchanged in every language so they match the legend.
 - Do not use `@php` or `@endphp` in Blade templates.
 - Keep hover motion behind `prefers-reduced-motion: no-preference`.

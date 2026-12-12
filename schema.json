@@ -1,6 +1,6 @@
 {
     "label": "Feast",
-    "description": "Elegant event catering design with white, cobalt and lemon colors, fine double lines and frames, pinstriped sections, a full width hero photo, menu cards and dietary markers",
+    "description": "Elegant wedding and event catering design with ivory, champagne and antique gold colors, serif headlines, fine double lines and frames, pinstriped sections, a full width hero photo, menu cards and dietary markers",
     "maintainer": "Aimeos",
     "email": "info@aimeos.org",
     "website": "https://pagible.com",
@@ -225,77 +225,77 @@
                 "--pico-font-family-display": {
                     "type": "string",
                     "hint": "Comma separated list of fonts used for headlines",
-                    "default": "Futura, 'Futura PT', 'Century Gothic', 'URW Gothic', 'Trebuchet MS', sans-serif"
+                    "default": "Didot, 'Bodoni 72', 'Bodoni MT', 'Playfair Display', Georgia, 'Times New Roman', serif"
                 },
                 "--pico-color": {
                     "type": "color",
                     "hint": "Default text color",
-                    "default": "#22305F"
+                    "default": "#4A4038"
                 },
                 "--pico-background-color": {
                     "type": "color",
                     "hint": "Background color of the pages",
-                    "default": "#FFFFFF"
+                    "default": "#FBF8F2"
                 },
                 "--pico-text-selection-color": {
                     "type": "color",
                     "hint": "Background color of selected text",
-                    "default": "#F7D54A80"
+                    "default": "#D9C49F80"
                 },
                 "--pico-contrast": {
                     "type": "color",
                     "hint": "Color of elements with strong contrast to the background",
-                    "default": "#14286B"
+                    "default": "#2F2620"
                 },
                 "--pico-contrast-hover": {
                     "type": "color",
                     "hint": "Contrast color when hovering or focusing an element",
-                    "default": "#0E1D52"
+                    "default": "#1F1914"
                 },
                 "--pico-contrast-inverse": {
                     "type": "color",
                     "hint": "Text color on elements using the contrast color",
-                    "default": "#FFFFFF"
+                    "default": "#FFFDF9"
                 },
                 "--pico-primary": {
                     "type": "color",
                     "hint": "Main brand color used for links and buttons",
-                    "default": "#1E44B8"
+                    "default": "#8A6A30"
                 },
                 "--pico-primary-background": {
                     "type": "color",
                     "hint": "Background color of primary buttons and highlights",
-                    "default": "#1E44B8"
+                    "default": "#8A6A30"
                 },
                 "--pico-primary-hover": {
                     "type": "color",
                     "hint": "Primary color when hovering or focusing an element",
-                    "default": "#17389A"
+                    "default": "#6E5424"
                 },
                 "--pico-primary-hover-background": {
                     "type": "color",
                     "hint": "Primary background color when hovering or focusing an element",
-                    "default": "#17389A"
+                    "default": "#6E5424"
                 },
                 "--pico-secondary": {
                     "type": "color",
                     "hint": "Additional color used for less important links and buttons",
-                    "default": "#F7D54A"
+                    "default": "#D9C49F"
                 },
                 "--pico-secondary-background": {
                     "type": "color",
                     "hint": "Background color of secondary buttons",
-                    "default": "#F7D54A"
+                    "default": "#D9C49F"
                 },
                 "--pico-secondary-hover": {
                     "type": "color",
                     "hint": "Secondary color when hovering or focusing an element",
-                    "default": "#F3C824"
+                    "default": "#CDB384"
                 },
                 "--pico-secondary-hover-background": {
                     "type": "color",
                     "hint": "Secondary background color when hovering or focusing an element",
-                    "default": "#F3C824"
+                    "default": "#CDB384"
                 },
                 "--pico-border-radius": {
                     "type": "string",
@@ -316,72 +316,72 @@
                 "--pico-color": {
                     "type": "color",
                     "hint": "Default text color",
-                    "default": "#E2E8F8"
+                    "default": "#E8DFD1"
                 },
                 "--pico-background-color": {
                     "type": "color",
                     "hint": "Background color of the pages",
-                    "default": "#0C1533"
+                    "default": "#191512"
                 },
                 "--pico-text-selection-color": {
                     "type": "color",
                     "hint": "Background color of selected text",
-                    "default": "#F7D54A59"
+                    "default": "#D4B57A59"
                 },
                 "--pico-contrast": {
                     "type": "color",
                     "hint": "Color of elements with strong contrast to the background",
-                    "default": "#F4F6FD"
+                    "default": "#F6EFE3"
                 },
                 "--pico-contrast-hover": {
                     "type": "color",
                     "hint": "Contrast color when hovering or focusing an element",
-                    "default": "#FFFFFF"
+                    "default": "#FFFDF9"
                 },
                 "--pico-contrast-inverse": {
                     "type": "color",
                     "hint": "Text color on elements using the contrast color",
-                    "default": "#0C1533"
+                    "default": "#191512"
                 },
                 "--pico-primary": {
                     "type": "color",
                     "hint": "Main brand color used for links and buttons",
-                    "default": "#93ACFF"
+                    "default": "#D4B57A"
                 },
                 "--pico-primary-background": {
                     "type": "color",
                     "hint": "Background color of primary buttons and highlights",
-                    "default": "#93ACFF"
+                    "default": "#D4B57A"
                 },
                 "--pico-primary-hover": {
                     "type": "color",
                     "hint": "Primary color when hovering or focusing an element",
-                    "default": "#B3C5FF"
+                    "default": "#E3CA98"
                 },
                 "--pico-primary-hover-background": {
                     "type": "color",
                     "hint": "Primary background color when hovering or focusing an element",
-                    "default": "#B3C5FF"
+                    "default": "#E3CA98"
                 },
                 "--pico-secondary": {
                     "type": "color",
                     "hint": "Additional color used for less important links and buttons",
-                    "default": "#F7D54A"
+                    "default": "#E6D5B8"
                 },
                 "--pico-secondary-background": {
                     "type": "color",
                     "hint": "Background color of secondary buttons",
-                    "default": "#F7D54A"
+                    "default": "#E6D5B8"
                 },
                 "--pico-secondary-hover": {
                     "type": "color",
                     "hint": "Secondary color when hovering or focusing an element",
-                    "default": "#FADF70"
+                    "default": "#F0E3CC"
                 },
                 "--pico-secondary-hover-background": {
                     "type": "color",
                     "hint": "Secondary background color when hovering or focusing an element",
-                    "default": "#FADF70"
+                    "default": "#F0E3CC"
                 }
             }
         }
