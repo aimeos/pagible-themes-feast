@@ -553,14 +553,15 @@ class FeastDemo extends AbstractDemo
             $svg = <<<'SVG'
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 92" role="img" aria-labelledby="title desc">
   <title id="title">Tafel &amp; Thyme logo</title>
-  <desc id="desc">Tafel &amp; Thyme wordmark in serif type beside a thyme sprig inside an arch</desc>
-  <style>@media (prefers-color-scheme: dark) { .arch { stroke: #C9A25A } .stem { stroke: #B5C48A } .leaf { fill: #B5C48A } .ink { fill: #F3ECDD } .tag { fill: #C9A25A } }</style>
+  <desc id="desc">Tafel &amp; Thyme wordmark in bold and italic type beside a lemon slice</desc>
+  <style>@media (prefers-color-scheme: dark) { .ink { fill: #FFFFFF } .amp { fill: #93ACFF } .tag { fill: #F7D54A } .rind { stroke: #93ACFF } }</style>
   <g fill="none" fill-rule="evenodd">
-    <path class="arch" d="M10 82V40a26 26 0 0 1 52 0v42Z" stroke="#8A6220" stroke-width="2.5"/>
-    <path class="stem" d="M36 74V30" stroke="#4E5B36" stroke-width="2.5" stroke-linecap="round"/>
-    <path class="leaf" d="M36 36c-6-1-9-5-9-9 5 0 9 3 9 9Zm0 0c6-1 9-5 9-9-5 0-9 3-9 9Zm0 12c-7-1-10-5-10-10 6 0 10 4 10 10Zm0 0c7-1 10-5 10-10-6 0-10 4-10 10Zm0 12c-7-1-11-6-11-11 6 0 11 5 11 11Zm0 0c7-1 11-6 11-11-6 0-11 5-11 11Z" fill="#4E5B36"/>
-    <text class="ink" x="80" y="54" fill="#2B2B25" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-size="38" font-style="italic" letter-spacing="1">Tafel &amp; Thyme</text>
-    <text class="tag" x="82" y="78" fill="#8A6220" font-family="Avenir Next, Segoe UI, Helvetica Neue, sans-serif" font-size="12" letter-spacing="5">EVENT CATERING · MUNICH</text>
+    <circle class="rind" cx="40" cy="46" r="34" fill="#F7D54A" stroke="#1E44B8" stroke-width="3"/>
+    <circle cx="40" cy="46" r="27" fill="#FCE88E"/>
+    <path d="M14 46h52M40 20v52M21.6 27.6l36.8 36.8M58.4 27.6 21.6 64.4" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="40" cy="46" r="4" fill="#FFFFFF"/>
+    <text x="90" y="56" font-size="36"><tspan class="ink" fill="#14286B" font-family="Futura, Century Gothic, URW Gothic, Trebuchet MS, sans-serif" font-weight="800" letter-spacing="-1">Tafel</tspan><tspan class="amp" fill="#1E44B8" font-family="Georgia, Times New Roman, serif" font-style="italic"> &amp; Thyme</tspan></text>
+    <text class="tag" x="92" y="78" fill="#1E44B8" font-family="Gill Sans, Trebuchet MS, sans-serif" font-size="12" font-weight="700" letter-spacing="4">EVENT CATERING · MUNICH</text>
   </g>
 </svg>
 SVG;
@@ -569,7 +570,7 @@ SVG;
                 $svg,
                 'tafel-thyme-logo.svg',
                 'Tafel & Thyme logo',
-                'Tafel & Thyme wordmark in serif type beside a thyme sprig inside an arch',
+                'Tafel & Thyme wordmark in bold and italic type beside a lemon slice',
                 true,
             );
         }

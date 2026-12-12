@@ -1,12 +1,12 @@
 /**
- * Feast Theme - Cards with arched photos and centered serif titles
+ * Feast Theme - Cards as napkins with a scalloped hem
  * @license MIT, https://opensource.org/license/MIT
  */
 
 .cards .card-list {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
-    gap: 3rem 2rem;
+    gap: 2.5rem 2rem;
 }
 
 .cards .card-item {
@@ -15,12 +15,21 @@
     text-align: center;
 }
 
+main .cards .card-list.layout-cards .card-item {
+    padding: 0.75rem 0.75rem 2.75rem;
+    border-radius: var(--pico-border-radius) var(--pico-border-radius) 0 0;
+    background: var(--pico-card-background-color);
+    mask:
+        radial-gradient(circle closest-side, #000000 96%, #00000000) 0 100% / 1.25rem 1.25rem round no-repeat,
+        linear-gradient(#000000, #000000) 0 0 / 100% calc(100% - 0.625rem) no-repeat;
+}
+
 .cards .card-item picture,
 .cards .card-item .card-image {
     display: block;
-    aspect-ratio: 4 / 5;
+    aspect-ratio: 4 / 3;
     overflow: hidden;
-    border-radius: 50% 50% var(--pico-border-radius) var(--pico-border-radius) / 40% 40% var(--pico-border-radius) var(--pico-border-radius);
+    border-radius: calc(var(--pico-border-radius) * 0.75);
     background: var(--pico-muted-background-color);
 }
 
@@ -47,12 +56,12 @@
 
 .cards .card-text {
     flex-grow: 1;
-    padding: 1.75rem 0.75rem 0;
+    padding: 1.75rem 1rem 0;
 }
 
 .cards .card-text .title {
     margin: 0 0 0.75rem;
-    font-size: clamp(1.6rem, 2.4vw, 2rem);
+    font-size: clamp(1.45rem, 2.2vw, 1.75rem);
 }
 
 .cards .card-text .title a {
@@ -61,42 +70,45 @@
 }
 
 .cards .card-text .title a:hover {
-    color: var(--pico-secondary);
+    color: var(--pico-primary);
+    text-decoration: underline 0.2em var(--pico-secondary);
+    text-underline-offset: 0.2em;
 }
 
 .cards .card-text .cms-text {
     max-width: 24rem;
     margin-inline: auto;
     color: var(--pico-muted-color);
-    font-size: 0.95rem;
-    line-height: 1.75;
+    font-size: 1rem;
+    line-height: 1.7;
 }
 
 .cards .card-text .cms-text strong {
     color: var(--pico-contrast);
-    font-weight: 600;
+    font-weight: 700;
 }
 
 .cards .card-text .cms-text > :last-child {
     margin-bottom: 0;
 }
 
-/* Cards without images become framed menu notes */
-
-main .cards .card-list.layout-cards .card-item:not(:has(picture, .card-image)) {
-    padding: 2.5rem 1.75rem;
-    border: 1px solid var(--pico-muted-border-color);
-    border-radius: var(--pico-border-radius);
-    outline: 1px solid var(--pico-muted-border-color);
-    outline-offset: -0.5rem;
-    background: var(--pico-card-background-color);
-}
+/* Cards without images get a lemon dot on top */
 
 main .cards .card-list.layout-cards .card-item:not(:has(picture, .card-image)) .card-text {
-    padding: 0;
+    padding-top: 1.5rem;
 }
 
-/* Badges and figures: free-standing logos and large serif numbers */
+main .cards .card-list.layout-cards .card-item:not(:has(picture, .card-image)) .card-text::before {
+    content: "";
+    display: block;
+    width: 1rem;
+    height: 1rem;
+    margin: 0 auto 1.25rem;
+    border-radius: 50%;
+    background: var(--pico-secondary);
+}
+
+/* Badges and figures: free-standing logos and large numbers */
 
 .cards .card-list:is(.layout-badges, .layout-figures) {
     width: 100%;
@@ -148,15 +160,16 @@ main .cards .card-list.layout-cards .card-item:not(:has(picture, .card-image)) .
 
 .cards .card-list.layout-badges .title {
     margin: 0 0 0.25rem;
-    font-size: 1.35rem;
+    font-size: 1.3rem;
 }
 
 .cards .card-list:is(.layout-badges, .layout-figures) .cms-text,
 .cards .card-list:is(.layout-badges, .layout-figures) .cms-text p {
     margin: 0;
     color: var(--pico-muted-color);
-    font-size: 0.8rem;
-    letter-spacing: 0.14em;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
     text-transform: uppercase;
 }
 
@@ -164,11 +177,19 @@ main .cards .card-list.layout-cards .card-item:not(:has(picture, .card-image)) .
     height: 2.5rem;
 }
 
+/* Figures sit on lemon circles like slices of citrus */
 .cards .card-list.layout-figures .title {
-    margin: 0 0 0.5rem;
-    color: var(--pico-secondary);
-    font-size: clamp(3.25rem, 7vw, 4.5rem);
-    font-style: italic;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 9rem;
+    height: 9rem;
+    margin: 0 auto 1rem;
+    border-radius: 50%;
+    color: var(--pico-secondary-inverse);
+    background: var(--pico-secondary);
+    box-shadow: inset 0 0 0 0.5rem var(--pico-secondary), inset 0 0 0 0.6875rem var(--pico-background-color);
+    font-size: clamp(1.75rem, 3vw, 2.25rem);
     line-height: 1;
 }
 
@@ -176,4 +197,3 @@ main .cards .card-list.layout-cards .card-item:not(:has(picture, .card-image)) .
     color: inherit;
     text-decoration: none;
 }
-

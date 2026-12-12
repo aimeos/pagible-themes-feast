@@ -1,24 +1,24 @@
 /**
- * Feast Theme - Table as a price list with dotted leaders
+ * Feast Theme - Table as a scalloped price list with dotted leaders
  * @license MIT, https://opensource.org/license/MIT
  */
 
 .table-responsive {
     max-width: 56rem;
     margin-inline: auto;
-    padding: clamp(1.5rem, 4vw, 2.5rem);
-    border: 1px solid var(--pico-muted-border-color);
-    border-radius: var(--pico-border-radius);
-    outline: 1px solid var(--pico-muted-border-color);
-    outline-offset: -0.5rem;
+    padding: clamp(2rem, 4vw, 3rem) clamp(1.5rem, 4vw, 2.5rem);
     background: var(--pico-card-background-color);
+    mask:
+        radial-gradient(circle closest-side, #000000 96%, #00000000) 0 0 / 1.25rem 1.25rem round no-repeat,
+        radial-gradient(circle closest-side, #000000 96%, #00000000) 0 100% / 1.25rem 1.25rem round no-repeat,
+        linear-gradient(#000000, #000000) 0 50% / 100% calc(100% - 1.25rem) no-repeat;
 }
 
 .table-row {
     display: flex;
     align-items: baseline;
     gap: 1rem;
-    border-bottom: 1px dotted var(--pico-form-element-border-color);
+    border-bottom: 2px dotted var(--pico-primary-focus);
 }
 
 .table-row:last-child {
@@ -31,10 +31,10 @@
 }
 
 .table-col.th {
-    color: var(--pico-secondary);
-    font-size: 0.72rem;
-    font-weight: 600;
-    letter-spacing: 0.18em;
+    color: var(--pico-primary);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
 }
 
@@ -45,8 +45,8 @@
 .table-col.td:first-child {
     color: var(--pico-contrast);
     font-family: var(--pico-font-family-display);
-    font-size: 1.25rem;
-    font-weight: 500;
+    font-size: 1.1rem;
+    font-weight: 700;
 }
 
 .table-col:last-child:not(:first-child) {
@@ -55,8 +55,8 @@
 
 .table-col.td:last-child:not(:first-child) {
     color: var(--pico-contrast);
-    font-family: var(--pico-font-family-display);
-    font-size: 1.25rem;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1.2rem;
     font-style: italic;
 }
 

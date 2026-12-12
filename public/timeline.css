@@ -1,5 +1,5 @@
 /**
- * Feast Theme - Timeline with roman numerals in fine rings
+ * Feast Theme - Timeline with numbers on lemon slices joined by stitched lines
  * @license MIT, https://opensource.org/license/MIT
  */
 
@@ -34,7 +34,7 @@
     top: calc(var(--marker) + 0.5rem);
     bottom: calc(0.5rem - var(--gap));
     inset-inline-start: calc(var(--marker) / 2);
-    border-inline-start: 1px solid var(--pico-muted-border-color);
+    border-inline-start: 2px dashed var(--pico-primary-focus);
 }
 
 .timeline .marker {
@@ -46,34 +46,32 @@
     justify-content: center;
     width: var(--marker);
     height: var(--marker);
-    border: 1px solid var(--pico-secondary);
     border-radius: 50%;
-    outline: 1px solid var(--pico-muted-border-color);
-    outline-offset: 0.25rem;
-    color: var(--pico-secondary);
-    background: var(--pico-background-color);
+    color: var(--pico-secondary-inverse);
+    background: var(--pico-secondary);
+    box-shadow: inset 0 0 0 0.25rem var(--pico-secondary), inset 0 0 0 0.375rem var(--pico-background-color);
     font-family: var(--pico-font-family-display);
     font-size: 1.35rem;
-    font-style: italic;
+    font-weight: 800;
     line-height: 1;
 }
 
 .timeline .marker::before {
-    content: counter(step, upper-roman);
+    content: counter(step);
 }
 
 .timeline .label {
     margin: 0 0 0.35rem;
-    color: var(--pico-secondary);
-    font-size: 0.72rem;
-    font-weight: 600;
-    letter-spacing: 0.2em;
+    color: var(--pico-primary);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
 }
 
 .timeline .title {
     margin: 0 0 0.5rem;
-    font-size: clamp(1.6rem, 2.6vw, 2rem);
+    font-size: clamp(1.4rem, 2.3vw, 1.75rem);
     text-align: start;
 }
 
@@ -109,6 +107,6 @@
         bottom: auto;
         inset-inline: calc(50% + var(--marker) / 2 + 0.75rem) calc(0.75rem - var(--gap) - 50% + var(--marker) / 2);
         border-inline-start: 0;
-        border-top: 1px solid var(--pico-muted-border-color);
+        border-top: 2px dashed var(--pico-primary-focus);
     }
 }

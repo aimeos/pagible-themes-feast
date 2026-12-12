@@ -1,6 +1,6 @@
 # Feast Theme
 
-Elegant event catering design for weddings, corporate events and private dinners, with serif headlines, arched photo frames, printed menu cards and dietary markers for [PagibleAI CMS](https://pagible.com).
+Sunny Riviera garden party design for event catering, with gingham and striped tablecloth patterns, scalloped edges, a full width hero photo, menu cards and dietary markers for [PagibleAI CMS](https://pagible.com).
 
 This package is part of the [PagibleAI CMS monorepo](https://github.com/aimeos/pagible).
 
@@ -15,11 +15,11 @@ Select *Feast* as **Theme** in the page properties of the root page; new subpage
 
 ## Design
 
-- **Style**: Printed wedding stationery and a set dinner table, with hairline frames, inset outlines, diamond ornaments and arched photos
-- **Palette**: Ivory (`#FAF6EE`), olive (`#4E5B36`), brass (`#8A6220`) and deep forest green (`#1F2A22`); dark mode turns into a candlelit dining room
-- **Typography**: Light serif display headlines with italic accents and a small uppercase sans-serif for labels and navigation
-- **Header**: Sticky header with a double rule, italic serif brand, spaced uppercase menu, brass phone link and an olive call-to-action as last menu item
-- **Elements**: Course menu cards with dietary markers, framed pricing packages, roman-numeral timelines, italic serif testimonials, an invitation-style call to action and a forest green footer
+- **Style**: A summer garden party with gingham sections, striped awnings, scalloped cards and photos and lemon polka dots
+- **Palette**: White (`#FFFFFF`), cobalt (`#1E44B8`), lemon (`#F7D54A`) and navy (`#14286B`); dark mode turns into a deep navy summer night
+- **Typography**: Heavy geometric sans headlines mixed with italic serif accents and bold uppercase labels
+- **Header**: Sticky header with a scalloped cobalt and white awning valance, bold uppercase menu, phone link and a cobalt pill as last menu item
+- **Elements**: Full width hero photo with a scalloped text card, stitched course menu cards with lemon diet badges, scalloped pricing packages, lemon slice timelines, a lemon call to action on cobalt stripes and a navy footer
 - **Motion**: Gentle image zooms only with `prefers-reduced-motion: no-preference`
 - **CSS framework**: Pico CSS with `--pico-*` custom property overrides
 
@@ -62,14 +62,14 @@ Theme colors and properties can be customized in the admin panel:
 
 | Property | Default | Description |
 |----------|---------|-------------|
-| `--pico-color` | `#2B2B25` | Body text color |
-| `--pico-background-color` | `#FAF6EE` | Page background (ivory) |
-| `--pico-contrast` | `#1F2A22` | Forest green for outlines and dark buttons |
-| `--pico-primary` | `#4E5B36` | Primary accent (olive) |
-| `--pico-secondary` | `#8A6220` | Secondary accent (brass) for ornaments and labels |
-| `--pico-border-radius` | `0.25rem` | Base border radius |
-| `--pico-font-family-sans-serif` | `'Avenir Next', Avenir, 'Segoe UI', …` | Body font stack |
-| `--pico-font-family-display` | `'Cormorant Garamond', 'Iowan Old Style', 'Palatino Linotype', …` | Headline font stack |
+| `--pico-color` | `#22305F` | Body text color |
+| `--pico-background-color` | `#FFFFFF` | Page background (white) |
+| `--pico-contrast` | `#14286B` | Navy for headlines and dark text |
+| `--pico-primary` | `#1E44B8` | Primary accent (cobalt) |
+| `--pico-secondary` | `#F7D54A` | Secondary accent (lemon) for pills, badges and dots |
+| `--pico-border-radius` | `0.75rem` | Base border radius |
+| `--pico-font-family-sans-serif` | `'Gill Sans', 'Gill Sans MT', Seravek, …` | Body font stack |
+| `--pico-font-family-display` | `Futura, 'Futura PT', 'Century Gothic', …` | Headline font stack |
 
 Further `--pico-*` variables (hover colors, selection color, dark mode colors, …) are available in the admin panel.
 
@@ -99,6 +99,7 @@ Without `--tenant`, the demo is created for the `feast` tenant; use `--tenant=` 
 │   ├── i18n/            Admin translations of the config and element fields
 │   └── *.css            Content element and layout styles
 └── views/
+    ├── hero.blade.php   Hero with full width image sizes
     ├── menu.blade.php   Course menu card
     └── layouts/
         └── main.blade.php

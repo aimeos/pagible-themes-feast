@@ -1,5 +1,5 @@
 /**
- * Feast Theme - Pricing as framed menu cards
+ * Feast Theme - Pricing as scalloped cards, the highlighted one in cobalt
  * @license MIT, https://opensource.org/license/MIT
  */
 
@@ -24,53 +24,66 @@
     padding-top: 1rem;
 }
 
-/* Inset hairline frame like a printed menu */
 .pricing-item {
     position: relative;
     display: flex;
     flex-direction: column;
-    border: 1px solid var(--pico-muted-border-color);
-    border-radius: var(--pico-border-radius);
-    outline: 1px solid var(--pico-muted-border-color);
-    outline-offset: -0.5rem;
+    padding-block: 0.75rem;
     background: var(--pico-card-background-color);
     text-align: center;
+    mask:
+        radial-gradient(circle closest-side, #000000 96%, #00000000) 0 0 / 1.25rem 1.25rem round no-repeat,
+        radial-gradient(circle closest-side, #000000 96%, #00000000) 0 100% / 1.25rem 1.25rem round no-repeat,
+        linear-gradient(#000000, #000000) 0 50% / 100% calc(100% - 1.25rem) no-repeat;
 }
 
+/* The highlighted package inverts to cobalt with white text */
 .pricing-item.highlight {
-    border-color: var(--pico-secondary);
-    outline-color: var(--pico-secondary);
-    box-shadow: var(--pico-card-box-shadow);
+    --pico-color: #FFFFFF;
+    --pico-muted-color: #DCE4FB;
+    --pico-muted-border-color: #FFFFFF4D;
+    --pico-contrast: #FFFFFF;
+    --pico-h3-color: #FFFFFF;
+    color: #FFFFFF;
+    background: #1E44B8;
+}
+
+.pricing-item.highlight .name {
+    color: #FFFFFF;
 }
 
 .pricing-item .badge {
     position: absolute;
-    inset-block-start: 0;
+    inset-block-start: 1.75rem;
     inset-inline-start: 50%;
     z-index: 2;
-    padding: 0.35rem 1rem;
-    border-radius: var(--pico-border-radius);
-    color: var(--pico-secondary-inverse);
-    background: var(--pico-secondary);
-    font-size: 0.7rem;
-    font-weight: 600;
-    letter-spacing: 0.18em;
+    padding: 0.3rem 0.9rem;
+    border-radius: 999rem;
+    color: #14286B;
+    background: #F7D54A;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
     white-space: nowrap;
-    translate: -50% -50%;
+    translate: -50% 0;
 }
 
 [dir=rtl] .pricing-item .badge {
-    translate: 50% -50%;
+    translate: 50% 0;
+}
+
+.pricing-item.highlight:not(:has(picture)) .pricing-header {
+    padding-top: 4.5rem;
 }
 
 .pricing-item picture {
     display: block;
     flex: 0 0 auto;
     aspect-ratio: 16 / 10;
-    margin: 1rem 1rem 0;
+    margin: 0.75rem 0.75rem 0;
     overflow: hidden;
-    border-radius: 999rem 999rem 0 0 / 60% 60% 0 0;
+    border-radius: calc(var(--pico-border-radius) * 0.75);
 }
 
 .pricing-item .pricing-image img {
@@ -98,8 +111,7 @@
 .pricing-header .name {
     order: 1;
     margin: 0 0 0.75rem;
-    font-size: clamp(1.75rem, 2.6vw, 2.25rem);
-    font-style: italic;
+    font-size: clamp(1.6rem, 2.4vw, 2rem);
 }
 
 .pricing-header .cms-text {
@@ -128,7 +140,8 @@
 .pricing-header .price .amount {
     font-family: var(--pico-font-family-display);
     font-size: clamp(2.25rem, 3.5vw, 2.75rem);
-    font-weight: 500;
+    font-weight: 800;
+    letter-spacing: -0.02em;
 }
 
 .pricing-header .price .currency {
@@ -139,9 +152,9 @@
 .pricing-header .price .unit {
     flex-basis: 100%;
     color: var(--pico-muted-color);
-    font-size: 0.7rem;
-    font-weight: 600;
-    letter-spacing: 0.16em;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
 }
 
@@ -149,7 +162,7 @@
     flex-grow: 1;
     margin-top: 1.75rem;
     padding-block: 1.75rem 1rem;
-    border-top: 1px solid var(--pico-muted-border-color);
+    border-top: 2px dashed var(--pico-muted-border-color);
     color: var(--pico-color);
     font-size: 0.95rem;
 }
@@ -166,13 +179,13 @@
 }
 
 .pricing-item .features li + li::before {
-    content: "\00B7";
-    content: "\00B7" / "";
+    content: "";
     display: block;
-    margin-bottom: 0.35rem;
-    color: var(--pico-secondary);
-    font-size: 1.25rem;
-    line-height: 0.5;
+    width: 0.4rem;
+    height: 0.4rem;
+    margin: 0 auto 0.7rem;
+    border-radius: 50%;
+    background: var(--pico-secondary);
 }
 
 .pricing-item > .btn,
@@ -190,13 +203,27 @@
 
 .pricing-item:not(.highlight) > .btn,
 .pricing-item:not(.highlight) > form .btn {
-    border-color: var(--pico-contrast-border);
-    color: var(--pico-contrast);
+    color: var(--pico-primary);
     background: transparent;
 }
 
-.pricing-item:not(.highlight) > .btn:hover,
-.pricing-item:not(.highlight) > form .btn:hover {
-    color: var(--pico-contrast-inverse);
-    background: var(--pico-contrast);
+.pricing-item.highlight > .btn,
+.pricing-item.highlight > form .btn {
+    border-color: #F7D54A;
+    color: #14286B;
+    background: #F7D54A;
+}
+
+.pricing-item > .btn:hover,
+.pricing-item > form .btn:hover {
+    border-color: var(--pico-secondary);
+    color: var(--pico-secondary-inverse);
+    background: var(--pico-secondary);
+}
+
+.pricing-item.highlight > .btn:hover,
+.pricing-item.highlight > form .btn:hover {
+    border-color: #FFFFFF;
+    color: #14286B;
+    background: #FFFFFF;
 }

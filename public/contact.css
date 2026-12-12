@@ -1,5 +1,5 @@
 /**
- * Feast Theme - Event inquiry form on a framed card
+ * Feast Theme - Event inquiry form on a scalloped card
  * @license MIT, https://opensource.org/license/MIT
  */
 
@@ -20,13 +20,12 @@
 .contact form {
     max-width: 52rem;
     margin: clamp(2rem, 4vw, 3rem) auto 0;
-    padding: clamp(2rem, 5vw, 3.5rem) clamp(1.25rem, 5vw, 3.5rem);
-    border: 1px solid var(--pico-muted-border-color);
-    border-radius: var(--pico-border-radius);
-    outline: 1px solid var(--pico-muted-border-color);
-    outline-offset: -0.5rem;
+    padding: clamp(2.5rem, 5vw, 4rem) clamp(1.25rem, 5vw, 3.5rem);
     background: var(--pico-card-background-color);
-    box-shadow: var(--pico-card-box-shadow);
+    mask:
+        radial-gradient(circle closest-side, #000000 96%, #00000000) 0 0 / 1.5rem 1.5rem round no-repeat,
+        radial-gradient(circle closest-side, #000000 96%, #00000000) 0 100% / 1.5rem 1.5rem round no-repeat,
+        linear-gradient(#000000, #000000) 0 50% / 100% calc(100% - 1.5rem) no-repeat;
 }
 
 .contact .grid {
@@ -38,9 +37,9 @@
     display: inline-block;
     margin-bottom: 0.5rem;
     color: var(--pico-contrast);
-    font-size: 0.72rem;
-    font-weight: 600;
-    letter-spacing: 0.16em;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
     text-transform: uppercase;
 }
 
@@ -51,8 +50,8 @@
     width: 100%;
     margin: 0;
     padding: 0.85rem 1rem;
-    border: 1px solid var(--pico-form-element-border-color);
-    border-radius: var(--pico-border-radius);
+    border: 2px solid var(--pico-form-element-border-color);
+    border-radius: calc(var(--pico-border-radius) * 0.75);
     color: var(--pico-form-element-color);
     background-color: var(--pico-form-element-background-color);
     box-shadow: none;
@@ -74,6 +73,7 @@
 .contact textarea:focus {
     border-color: var(--pico-form-element-focus-color);
     box-shadow: 0 0 0 0.25rem var(--pico-secondary-focus);
+    outline: none;
 }
 
 .contact input::placeholder,
@@ -97,22 +97,22 @@
     min-width: 13rem;
     min-height: 3.25rem;
     margin: 0;
-    border: 1px solid var(--pico-primary);
-    border-radius: var(--pico-border-radius);
+    border: 2px solid var(--pico-primary);
+    border-radius: 999rem;
     color: var(--pico-primary-inverse);
     background: var(--pico-primary);
     font-family: inherit;
-    font-size: 0.78rem;
-    font-weight: 600;
-    letter-spacing: 0.16em;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
     text-transform: uppercase;
 }
 
 .contact button:hover,
 .contact button:focus {
-    border-color: var(--pico-primary-hover);
-    color: var(--pico-primary-inverse);
-    background: var(--pico-primary-hover);
+    border-color: var(--pico-secondary);
+    color: var(--pico-secondary-inverse);
+    background: var(--pico-secondary);
 }
 
 .contact button:disabled {
@@ -130,7 +130,7 @@
 .contact .errors:not(:empty) {
     margin-top: 1rem;
     padding: 1rem 1.25rem;
-    border-inline-start: 0.1875rem solid var(--pico-secondary);
+    border-inline-start: 0.25rem solid var(--pico-secondary);
     color: var(--pico-color);
     background: var(--pico-card-sectioning-background-color);
 }

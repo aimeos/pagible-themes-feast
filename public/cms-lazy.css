@@ -94,7 +94,7 @@ dialog.search button[type=reset]:hover {
 }
 
 dialog.search button[type=reset]:focus-visible {
-    outline: 0.125rem solid var(--pico-secondary);
+    outline: 0.1875rem solid var(--pico-primary);
     outline-offset: 0.125rem;
 }
 
@@ -132,8 +132,8 @@ dialog.search .result-title {
     display: block;
     color: var(--pico-contrast);
     font-family: var(--pico-font-family-display);
-    font-size: 1.35rem;
-    font-weight: 500;
+    font-size: 1.2rem;
+    font-weight: 800;
 }
 
 dialog.search .result-content {
@@ -161,8 +161,8 @@ dialog.search .load-more {
 
 blockquote {
     padding-block: 0.25rem;
-    border-inline-start: 1px solid var(--pico-secondary);
-    font-family: var(--pico-font-family-display);
+    border-inline-start: 0.375rem solid var(--pico-secondary);
+    font-family: Georgia, 'Times New Roman', serif;
     font-size: 1.35rem;
     font-style: italic;
 }
@@ -182,13 +182,23 @@ pre:has(> code) {
     background: var(--pico-code-background-color);
 }
 
-/* Footer: deep forest green like a linen napkin in the evening */
+/* Footer: navy night under a lemon and white striped awning */
 
 footer.cms-content {
+    position: relative;
     margin-top: 0;
-    border-top: 0.1875rem double #C9A25A;
-    color: #E8DFC9;
-    background: #1F2A22;
+    color: #DCE4FB;
+    background: #14286B;
+}
+
+footer.cms-content::before {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    top: 0;
+    height: 1.25rem;
+    background: repeating-linear-gradient(90deg, #F7D54A 0 2.5rem, #FFFFFF 2.5rem 5rem);
+    mask: radial-gradient(circle 1.25rem at 50% 0, #000000 96%, #00000000) 0 0 / 2.5rem 1.25rem repeat-x;
 }
 
 footer.cms-content > div,
@@ -198,11 +208,11 @@ footer.cms-content > :last-child:not(.hero) {
 }
 
 footer.cms-content .container {
-    padding-block: 4.5rem;
+    padding-block: 5.5rem 4.5rem;
 }
 
 footer.cms-content :is(h2, h3) {
-    color: #C9A25A;
+    color: #FFFFFF;
 }
 
 footer.cms-content h2 {
@@ -224,7 +234,7 @@ footer.cms-content .cards .card-list .card-item:hover {
     padding: 0;
     border: 0;
     box-shadow: none;
-    color: #E8DFC9;
+    color: #DCE4FB;
     background: transparent;
     text-align: start;
     transform: none;
@@ -237,17 +247,23 @@ footer.cms-content .cards .card-text {
 
 footer.cms-content .cards .cms-text,
 footer.cms-content .cards .cms-text :is(p, li) {
-    color: #E8DFC9;
+    color: #DCE4FB;
 }
 
 footer.cms-content .cards .title {
+    display: inline-block;
     margin-bottom: 1rem;
-    font-size: 1.5rem;
-    font-style: italic;
+    padding: 0.2rem 0.8rem;
+    border-radius: 999rem;
+    color: #14286B;
+    background: #F7D54A;
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
 }
 
 footer.cms-content .cards .cms-text {
-    font-size: 0.9rem;
+    font-size: 0.95rem;
     line-height: 1.9;
 }
 
@@ -265,23 +281,24 @@ footer.cms-content a,
 footer.cms-content a:visited {
     display: inline-block;
     padding-block: 0.25rem;
-    color: #F6EFE2;
+    color: #FFFFFF;
     text-decoration: none;
 }
 
 footer.cms-content a:hover,
 footer.cms-content a:focus-visible {
-    color: #C9A25A;
-    text-decoration: underline 1px;
+    color: #FFFFFF;
+    text-decoration: underline 0.2em #F7D54A;
     text-underline-offset: 0.3em;
 }
 
 footer.bottom {
     margin: 0;
-    color: #BDB5A3;
-    background: #18211B;
-    font-size: 0.7rem;
-    letter-spacing: 0.14em;
+    color: #B8C4EC;
+    background: #0E1D52;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
 }
 
@@ -312,8 +329,8 @@ footer.bottom .container {
 
 .cms-content th {
     color: var(--pico-contrast);
-    font-size: 0.75rem;
-    font-weight: 600;
-    letter-spacing: 0.14em;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
 }

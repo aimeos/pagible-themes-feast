@@ -11,18 +11,17 @@
     padding: 0;
 }
 
-.cms-content > .hero > .container {
-    max-width: 1280px !important;
-}
-
-/* Alternate ivory and linen sections */
-
-.cms-content[data-section=main] > :nth-child(even):not(.hero) {
-    background: var(--pico-muted-background-color);
-}
+/* Alternate white and blue gingham tablecloth sections */
 
 .cms-content[data-section=main] > :nth-child(odd):not(.hero) {
+    --pico-card-background-color: var(--pico-muted-background-color);
     background: var(--pico-background-color);
+}
+
+.cms-content[data-section=main] > :nth-child(even):not(.hero) {
+    background:
+        conic-gradient(var(--pico-muted-background-color) 0 25%, var(--pico-background-color) 0 50%, var(--pico-muted-background-color) 0 75%, var(--pico-muted-border-color) 0)
+        0 0 / 3rem 3rem;
 }
 
 .cms-content > :last-child:not(.hero) {
