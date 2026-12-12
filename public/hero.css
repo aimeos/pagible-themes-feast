@@ -1,5 +1,5 @@
 /**
- * Feast Theme - Full width hero photo with a scalloped hem and a scalloped text card
+ * Feast Theme - Full width hero photo with a finely framed text card
  * @license MIT, https://opensource.org/license/MIT
  */
 
@@ -30,34 +30,42 @@
     max-width: 38rem;
 }
 
-/* Text card with scalloped top and bottom edges over the photo */
+/* Text card with a fine inner frame over the photo */
 .hero > .container:has(.second) .first {
-    padding: clamp(2.5rem, 5vw, 3.75rem) clamp(1.75rem, 4vw, 3.25rem);
+    padding: clamp(3rem, 5.5vw, 4.25rem) clamp(2rem, 4.5vw, 3.75rem);
     background: var(--pico-background-color);
-    mask:
-        radial-gradient(circle closest-side, #000000 96%, #00000000) 0 0 / 1.5rem 1.5rem round no-repeat,
-        radial-gradient(circle closest-side, #000000 96%, #00000000) 0 100% / 1.5rem 1.5rem round no-repeat,
-        linear-gradient(#000000, #000000) 0 50% / 100% calc(100% - 1.5rem) no-repeat;
+    outline: 1px solid var(--pico-primary);
+    outline-offset: -0.75rem;
 }
 
 .hero .subtitle {
-    display: inline-block;
+    display: flex;
+    align-items: center;
+    gap: 0.875rem;
     margin-bottom: 1.5rem;
-    padding: 0.35rem 1rem;
-    border-radius: 999rem;
-    color: var(--pico-secondary-inverse);
-    background: var(--pico-secondary);
-    font-size: 0.8rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
+    color: var(--pico-primary);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
     text-transform: uppercase;
+}
+
+.hero .subtitle::before {
+    content: "";
+    width: 2.5rem;
+    height: 1px;
+    background: var(--pico-primary);
+}
+
+.hero > .container:not(:has(.second)) .subtitle {
+    justify-content: center;
 }
 
 .hero .title {
     margin-bottom: 1.5rem;
     color: var(--pico-h1-color);
     font-size: clamp(2.75rem, 5.5vw, 4.75rem);
-    line-height: 1;
+    line-height: 1.05;
     text-align: inherit;
 }
 
@@ -87,15 +95,12 @@
     justify-content: center;
 }
 
-/* Photo across the full width with a scalloped bottom hem */
+/* Photo across the full width */
 
 .hero .second {
     position: absolute;
     inset: 0;
     background: var(--pico-muted-background-color);
-    mask:
-        radial-gradient(circle closest-side, #000000 96%, #00000000) 0 100% / 3rem 3rem round no-repeat,
-        linear-gradient(#000000, #000000) 0 0 / 100% calc(100% - 1.5rem) no-repeat;
 }
 
 .hero .second picture,

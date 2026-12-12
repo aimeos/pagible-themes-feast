@@ -1,5 +1,5 @@
 /**
- * Feast Theme - Image and text with a scalloped photo on a lemon offset
+ * Feast Theme - Image and text with a photo in an offset fine frame
  * @license MIT, https://opensource.org/license/MIT
  */
 
@@ -29,12 +29,23 @@
     position: relative;
     width: calc(100% - 1.25rem);
     margin: 0 1.25rem 1.25rem 0;
-    filter: drop-shadow(1.25rem 1.25rem 0 var(--pico-secondary));
+    isolation: isolate;
+}
+
+.image-text picture::before {
+    content: "";
+    position: absolute;
+    inset: 1.25rem -1.25rem -1.25rem 1.25rem;
+    z-index: -1;
+    border: 1px solid var(--pico-primary);
 }
 
 [dir=rtl] .image-text picture {
     margin: 0 0 1.25rem 1.25rem;
-    filter: drop-shadow(-1.25rem 1.25rem 0 var(--pico-secondary));
+}
+
+[dir=rtl] .image-text picture::before {
+    inset: 1.25rem 1.25rem -1.25rem -1.25rem;
 }
 
 .image-text img {
@@ -42,12 +53,6 @@
     aspect-ratio: 4 / 5;
     border-radius: 0;
     object-fit: cover;
-    mask:
-        radial-gradient(circle closest-side, #000000 96%, #00000000) 0 0 / 1.5rem 1.5rem round no-repeat,
-        radial-gradient(circle closest-side, #000000 96%, #00000000) 0 100% / 1.5rem 1.5rem round no-repeat,
-        radial-gradient(circle closest-side, #000000 96%, #00000000) 0 0 / 1.5rem 1.5rem no-repeat round,
-        radial-gradient(circle closest-side, #000000 96%, #00000000) 100% 0 / 1.5rem 1.5rem no-repeat round,
-        linear-gradient(#000000, #000000) 50% 50% / calc(100% - 1.5rem) calc(100% - 1.5rem) no-repeat;
 }
 
 .image-text .cms-text {
@@ -79,20 +84,18 @@
 
 .image-text .cms-text li {
     position: relative;
-    padding-inline-start: 1.5rem;
+    padding-inline-start: 1.75rem;
     list-style: none;
 }
 
 .image-text .cms-text li::before {
     content: "";
     position: absolute;
-    top: 0.6em;
+    top: 0.9em;
     inset-inline-start: 0;
-    width: 0.6rem;
-    height: 0.6rem;
-    border-radius: 50%;
-    background: var(--pico-secondary);
-    box-shadow: 0 0 0 0.15rem var(--pico-primary);
+    width: 0.875rem;
+    height: 1px;
+    background: var(--pico-primary);
 }
 
 .image-text .cms-text > :last-child {

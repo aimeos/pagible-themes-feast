@@ -1,6 +1,6 @@
 # Feast Theme
 
-Sunny Riviera garden party design for event catering, with gingham and striped tablecloth patterns, scalloped edges, a full width hero photo, menu cards and dietary markers for [PagibleAI CMS](https://pagible.com).
+Elegant event catering design with fine double lines and frames, pinstriped sections, a full width hero photo, menu cards and dietary markers for [PagibleAI CMS](https://pagible.com).
 
 This package is part of the [PagibleAI CMS monorepo](https://github.com/aimeos/pagible).
 
@@ -15,11 +15,11 @@ Select *Feast* as **Theme** in the page properties of the root page; new subpage
 
 ## Design
 
-- **Style**: A summer garden party with gingham sections, striped awnings, scalloped cards and photos and lemon polka dots
-- **Palette**: White (`#FFFFFF`), cobalt (`#1E44B8`), lemon (`#F7D54A`) and navy (`#14286B`); dark mode turns into a deep navy summer night
-- **Typography**: Heavy geometric sans headlines mixed with italic serif accents and bold uppercase labels
-- **Header**: Sticky header with a scalloped cobalt and white awning valance, bold uppercase menu, phone link and a cobalt pill as last menu item
-- **Elements**: Full width hero photo with a scalloped text card, stitched course menu cards with lemon diet badges, scalloped pricing packages, lemon slice timelines, a lemon call to action on cobalt stripes and a navy footer
+- **Style**: A fine printed menu card with hairline borders, inner double frames, pinstriped sections and a single lemon bead as ornament
+- **Palette**: White (`#FFFFFF`), cobalt (`#1E44B8`), lemon (`#F7D54A`) and navy (`#14286B`); dark mode turns into deep navy
+- **Typography**: Light geometric sans headlines mixed with italic serif accents and small letterspaced uppercase labels
+- **Header**: Sticky header with a fine double rule, letterspaced uppercase menu, phone link and an outlined last menu item
+- **Elements**: Full width hero photo with a framed text card, double framed course menu cards with outlined diet badges, bordered pricing packages, timelines with double rings, a framed lemon call to action on cobalt pinstripes and a navy footer
 - **Motion**: Gentle image zooms only with `prefers-reduced-motion: no-preference`
 - **CSS framework**: Pico CSS with `--pico-*` custom property overrides
 
@@ -66,8 +66,8 @@ Theme colors and properties can be customized in the admin panel:
 | `--pico-background-color` | `#FFFFFF` | Page background (white) |
 | `--pico-contrast` | `#14286B` | Navy for headlines and dark text |
 | `--pico-primary` | `#1E44B8` | Primary accent (cobalt) |
-| `--pico-secondary` | `#F7D54A` | Secondary accent (lemon) for pills, badges and dots |
-| `--pico-border-radius` | `0.75rem` | Base border radius |
+| `--pico-secondary` | `#F7D54A` | Secondary accent (lemon) for badges, ornaments and hover states |
+| `--pico-border-radius` | `0` | Base border radius |
 | `--pico-font-family-sans-serif` | `'Gill Sans', 'Gill Sans MT', Seravek, …` | Body font stack |
 | `--pico-font-family-display` | `Futura, 'Futura PT', 'Century Gothic', …` | Headline font stack |
 

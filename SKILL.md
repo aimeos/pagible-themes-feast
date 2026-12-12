@@ -1,6 +1,6 @@
 ---
 name: feast
-description: Sunny Riviera garden party design for event catering with white, cobalt and lemon colors, heavy sans headlines with italic serif accents, gingham and striped tablecloth patterns, scalloped edges, a full width hero photo, menu cards and dietary markers.
+description: Elegant event catering design with white, cobalt and lemon colors, light geometric sans headlines with italic serif accents, fine double lines and frames, pinstriped sections, a full width hero photo, menu cards and dietary markers.
 license: MIT
 metadata:
   author: Aimeos
@@ -10,34 +10,33 @@ metadata:
 
 ## Direction
 
-Feast looks like a summer garden party on the Riviera: a white tablecloth, cobalt and white striped awnings and lemons on the table. It should feel sunny, generous and trustworthy, and answer three questions fast: what we serve, for which occasions and how to request a proposal.
+Feast looks like a printed menu card at a fine summer wedding: white linen, cobalt hairlines and a single lemon accent. It should feel elegant, calm and trustworthy, and answer three questions fast: what we serve, for which occasions and how to request a proposal.
 
 ## Sources of truth
 
 - Use `schema.json` for theme tokens, page types, the `feast::caterer` config and the `feast::menu` element.
-- Use `public/cms.css` for tokens, the header awning, typography, ornaments and buttons.
+- Use `public/cms.css` for tokens, the header double rule, typography, ornaments and buttons.
 - Use `views/menu.blade.php` with `public/menu.css` for the course menu card.
 - Reuse the generic Pagible content views and only restyle them with the per-element CSS files.
 
 ## Visual language
 
-- Background: white `#FFFFFF`, every second section on a pale blue gingham (`conic-gradient` from the muted tokens); cards in white sections use the muted background instead.
-- Accents: cobalt `#1E44B8` for actions, links and italic accents, lemon `#F7D54A` as background for eyebrow pills, diet badges, dots and hover states. Never use lemon as text color on white.
-- Scallops: cards, menu cards, pricing items, forms, the hero text card and the bottom hem of the hero photo get scalloped edges with `radial-gradient` masks.
-- Awnings: cobalt and white stripes with a scalloped valance below the header, lemon and white stripes on top of the footer, cobalt stripes behind the call to action.
-- Display typography: heavy geometric sans (`--pico-font-family-display`, weight 800) mixed with italic Georgia for `em` accents.
-- Ornaments: a row of lemon polka dots below section headlines, dashed "stitching" lines instead of hairlines.
-- Buttons: round cobalt pills turning lemon on hover.
-- Footer stays navy and the call to action stays a lemon card on cobalt stripes in both color modes.
-- Dark mode is a summer night: deep navy background, light blue text and accents, lemon stays lemon.
+- Background: white `#FFFFFF`, every second section on pale blue with fine vertical pinstripes (`repeating-linear-gradient`, 1px lines every 1.25rem) between 1px rules.
+- Accents: cobalt `#1E44B8` for actions, links, lines and italic accents, lemon `#F7D54A` only for the bead of the headline ornament, the call to action card, badges and hover states. Never use lemon as text color on white.
+- Lines: only 1px borders, no rounded corners (`--pico-border-radius: 0`) except pill buttons and badges. Inner frames use `outline` with a negative `outline-offset`, rings use `3px double` borders.
+- Display typography: light geometric sans (`--pico-font-family-display`, weight 500) mixed with italic Georgia for `em` accents; labels in small, widely letterspaced uppercase (weight 600, 0.14–0.2em).
+- Ornaments: two hairlines with a small lemon bead below section headlines, short 1px rules before eyebrows and as list markers.
+- Buttons: cobalt pills with 1px borders turning lemon on hover.
+- Footer stays navy with a lemon double rule and the call to action stays a framed lemon card on cobalt pinstripes in both color modes.
+- Dark mode: deep navy background, light blue text and lines, lemon stays lemon.
 
 ## Components
 
-- Header: logo with a lemon slice, bold uppercase menu with a lemon underline on hover, cobalt pill as last menu item, awning valance.
-- Hero: photo across the full width with a scalloped hem and a scalloped white text card with a lemon eyebrow pill; on mobile the card overlaps the photo.
-- Menus: `feast::menu` cards with stitched edges, course names between dotted lines and lemon diet badges; pricing items as scalloped cards, the highlighted one in cobalt.
-- Events: timeline with numbers on lemon slices joined by dashed lines, contact form as a scalloped card.
-- Figures: numbers on lemon circles. Testimonials: scalloped notes with a lemon quote mark.
+- Header: logo with a finely drawn lemon slice, letterspaced uppercase menu with a hairline underline on hover, outlined last menu item, double rule below.
+- Hero: photo across the full width with a white text card framed by an inner hairline and a letterspaced eyebrow after a short rule; on mobile the card overlaps the photo.
+- Menus: `feast::menu` cards with a double frame, course names between hairlines and outlined diet badges; pricing items as bordered cards, the highlighted one in cobalt with an inner frame and a lemon badge on its top edge.
+- Events: timeline with numbers in double rings joined by hairlines, contact form as a bordered card.
+- Figures: numbers in double rings. Testimonials: bordered cards with a serif quote mark. Images in image-text elements get an offset hairline frame.
 
 ## Implementation rules
 

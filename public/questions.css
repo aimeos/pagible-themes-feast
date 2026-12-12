@@ -1,21 +1,24 @@
 /**
- * Feast Theme - Questions as rounded rows with lemon toggles
+ * Feast Theme - Questions as rows between hairlines with fine ring toggles
  * @license MIT, https://opensource.org/license/MIT
  */
 
 .questions .faqs {
     max-width: 50rem;
     display: grid;
-    gap: 0.75rem;
     margin: auto;
 }
 
 .questions details {
     margin: 0;
     padding: 0;
-    border: 0;
+    border: 1px solid var(--pico-muted-border-color);
     border-radius: var(--pico-border-radius);
     background: var(--pico-card-background-color);
+}
+
+.questions details + details {
+    margin-top: -1px;
 }
 
 .questions summary {
@@ -54,9 +57,9 @@
     width: 2rem;
     height: 2rem;
     padding: 0.45rem;
+    border: 1px solid var(--pico-primary);
     border-radius: 50%;
-    color: var(--pico-secondary-inverse);
-    background: var(--pico-secondary);
+    color: var(--pico-primary);
 }
 
 .questions details[open] summary svg {

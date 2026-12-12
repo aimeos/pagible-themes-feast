@@ -70,7 +70,7 @@
     --pico-form-element-color: #14286B;
     --pico-form-element-placeholder-color: #6B78A3;
     --pico-form-element-focus-color: #1E44B8;
-    --pico-border-radius: 0.75rem;
+    --pico-border-radius: 0;
     color-scheme: light;
 }
 
@@ -206,7 +206,7 @@
     --pico-form-element-color: #F4F6FD;
     --pico-form-element-placeholder-color: #8D99C2;
     --pico-form-element-focus-color: #F7D54A;
-    --pico-border-radius: 0.75rem;
+    --pico-border-radius: 0;
     color-scheme: dark;
 }
 
@@ -235,8 +235,8 @@ body {
 :where(a:not([role=button]):not([role=menuitem])),
 :where(a:not([role=button]):not([role=menuitem]):visited) {
     color: var(--pico-primary);
-    text-decoration-color: var(--pico-secondary);
-    text-decoration-thickness: 0.15em;
+    text-decoration-color: var(--pico-primary-focus);
+    text-decoration-thickness: 1px;
     text-underline-offset: 0.2em;
 }
 
@@ -261,7 +261,7 @@ body {
     inset-block-start: 1rem;
 }
 
-/* Header with a striped, scalloped awning valance hanging below it */
+/* Header closed by a fine double rule */
 
 body > header {
     position: sticky;
@@ -275,11 +275,9 @@ body > header::after {
     position: absolute;
     inset-inline: 0;
     top: 100%;
-    height: 1.5rem;
-    background: repeating-linear-gradient(90deg, var(--pico-primary) 0 1.75rem, var(--pico-muted-background-color) 1.75rem 3.5rem);
-    mask:
-        linear-gradient(#000000, #000000) 0 0 / 100% 0.625rem no-repeat,
-        radial-gradient(circle 0.875rem at 50% 0, #000000 96%, #00000000) 0 0.625rem / 1.75rem 0.875rem repeat-x;
+    height: 4px;
+    border-block: 1px solid var(--pico-primary);
+    background: var(--pico-background-color);
     pointer-events: none;
 }
 
@@ -327,7 +325,7 @@ header nav .brand a {
     color: var(--pico-contrast);
     font-family: var(--pico-font-family-display);
     font-size: 1.6rem;
-    font-weight: 800;
+    font-weight: 600;
     letter-spacing: -0.02em;
     text-decoration: none;
     text-transform: none;
@@ -345,9 +343,9 @@ header nav details.is-menu > summary:not([role]) {
     box-shadow: none;
     color: var(--pico-contrast);
     background: transparent;
-    font-size: 0.8rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
     list-style: none;
     text-decoration: none;
     text-transform: uppercase;
@@ -363,17 +361,16 @@ header nav details.is-menu[open] > summary:not([role]) {
     box-shadow: none;
     color: var(--pico-primary);
     background: transparent;
-    text-decoration: underline 0.25em var(--pico-secondary);
-    text-underline-offset: 0.35em;
+    text-decoration: underline 1px var(--pico-primary);
+    text-underline-offset: 0.5em;
 }
 
 header nav ul.menu > li:has(+ li.login) > a,
 header nav ul.menu > li:last-child:not(.login) > a {
     margin-inline-start: 0.5rem;
     padding-inline: 1.35rem;
-    border-radius: 999rem;
-    color: var(--pico-primary-inverse);
-    background: var(--pico-primary);
+    border: 1px solid var(--pico-primary);
+    color: var(--pico-primary);
     text-decoration: none;
     white-space: nowrap;
 }
@@ -382,8 +379,9 @@ header nav ul.menu > li:has(+ li.login) > a:hover,
 header nav ul.menu > li:has(+ li.login) > a:focus,
 header nav ul.menu > li:last-child:not(.login) > a:hover,
 header nav ul.menu > li:last-child:not(.login) > a:focus {
-    color: var(--pico-secondary-inverse);
-    background: var(--pico-secondary);
+    border: 1px solid var(--pico-primary);
+    color: var(--pico-primary-inverse);
+    background: var(--pico-primary);
     text-decoration: none;
 }
 
@@ -405,7 +403,7 @@ header nav details summary::-webkit-details-marker {
 }
 
 header nav details > summary + ul {
-    border: 2px solid var(--pico-primary);
+    border: 1px solid var(--pico-primary);
     border-radius: var(--pico-border-radius);
 }
 
@@ -489,7 +487,7 @@ header nav .sidebar-close button {
     header nav.small .menu > li > details > summary {
         font-family: var(--pico-font-family-display);
         font-size: 1.75rem;
-        font-weight: 800;
+        font-weight: 500;
         letter-spacing: -0.01em;
         text-transform: none;
     }
@@ -549,12 +547,12 @@ nav.breadcrumb li,
 nav.breadcrumb a {
     color: var(--pico-muted-color);
     font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
+    font-weight: 600;
+    letter-spacing: 0.14em;
     text-transform: uppercase;
 }
 
-/* Typography: heavy geometric sans mixed with italic serif accents */
+/* Typography: light geometric sans mixed with italic serif accents */
 
 .container {
     max-width: 1200px !important;
@@ -576,9 +574,9 @@ h5,
 h6 {
     color: var(--pico-h1-color);
     font-family: var(--pico-font-family-display);
-    font-weight: 800;
-    letter-spacing: -0.025em;
-    line-height: 1.05;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    line-height: 1.1;
     text-wrap: balance;
 }
 
@@ -600,14 +598,17 @@ h2 {
     text-align: center;
 }
 
-/* Row of lemon polka dots below section headlines */
+/* Fine rule with a lemon bead below section headlines */
 .container > h2::after {
     content: "";
     display: block;
-    width: 5.25rem;
-    height: 0.75rem;
-    margin: 1.25rem auto 0;
-    background: radial-gradient(circle closest-side, var(--pico-secondary) 92%, #00000000) 0 0 / 1.3125rem 0.75rem repeat-x;
+    width: 8rem;
+    height: 0.625rem;
+    margin: 1.5rem auto 0;
+    background:
+        radial-gradient(circle closest-side, var(--pico-secondary) 55%, var(--pico-primary) 60% 80%, #00000000 88%) 50% 50% / 0.625rem 0.625rem no-repeat,
+        linear-gradient(var(--pico-primary), var(--pico-primary)) 0 50% / calc(50% - 0.625rem) 1px no-repeat,
+        linear-gradient(var(--pico-primary), var(--pico-primary)) 100% 50% / calc(50% - 0.625rem) 1px no-repeat;
 }
 
 h3 {
@@ -629,7 +630,7 @@ img {
 }
 
 hr {
-    border-top: 2px dashed var(--pico-muted-border-color);
+    border-top: 1px solid var(--pico-muted-border-color);
 }
 
 mark {
@@ -638,7 +639,7 @@ mark {
     background: var(--pico-secondary);
 }
 
-/* Buttons: round pills, lemon on hover */
+/* Buttons: fine outlined pills, lemon on hover */
 
 .btn {
     display: inline-flex;
@@ -648,13 +649,13 @@ mark {
     min-height: 3rem;
     margin: 0.35rem 0;
     padding: 0.8rem 1.75rem;
-    border: 2px solid var(--pico-primary);
+    border: 1px solid var(--pico-primary);
     border-radius: 999rem;
     color: var(--pico-primary);
     background: var(--pico-background-color);
-    font-size: 0.85rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
     text-decoration: none;
     text-transform: uppercase;
 }

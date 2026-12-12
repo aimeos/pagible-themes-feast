@@ -65,7 +65,7 @@ dialog.search input {
 dialog.search input:focus-visible {
     outline: none;
     border-color: var(--pico-form-element-focus-color);
-    box-shadow: 0 0 0 0.25rem var(--pico-secondary-focus);
+    box-shadow: 0 0 0 1px var(--pico-form-element-focus-color);
 }
 
 dialog.search input::placeholder {
@@ -133,7 +133,7 @@ dialog.search .result-title {
     color: var(--pico-contrast);
     font-family: var(--pico-font-family-display);
     font-size: 1.2rem;
-    font-weight: 800;
+    font-weight: 500;
 }
 
 dialog.search .result-content {
@@ -161,7 +161,7 @@ dialog.search .load-more {
 
 blockquote {
     padding-block: 0.25rem;
-    border-inline-start: 0.375rem solid var(--pico-secondary);
+    border-inline-start: 1px solid var(--pico-primary);
     font-family: Georgia, 'Times New Roman', serif;
     font-size: 1.35rem;
     font-style: italic;
@@ -182,7 +182,7 @@ pre:has(> code) {
     background: var(--pico-code-background-color);
 }
 
-/* Footer: navy night under a lemon and white striped awning */
+/* Footer: navy night under a fine lemon double rule */
 
 footer.cms-content {
     position: relative;
@@ -195,10 +195,9 @@ footer.cms-content::before {
     content: "";
     position: absolute;
     inset-inline: 0;
-    top: 0;
-    height: 1.25rem;
-    background: repeating-linear-gradient(90deg, #F7D54A 0 2.5rem, #FFFFFF 2.5rem 5rem);
-    mask: radial-gradient(circle 1.25rem at 50% 0, #000000 96%, #00000000) 0 0 / 2.5rem 1.25rem repeat-x;
+    top: 0.75rem;
+    height: 4px;
+    border-block: 1px solid #F7D54A;
 }
 
 footer.cms-content > div,
@@ -218,6 +217,13 @@ footer.cms-content :is(h2, h3) {
 footer.cms-content h2 {
     margin-top: 0;
     font-size: clamp(1.9rem, 3.5vw, 2.6rem);
+}
+
+footer.cms-content .container > h2::after {
+    background:
+        radial-gradient(circle closest-side, #14286B 55%, #F7D54A 60% 80%, #00000000 88%) 50% 50% / 0.625rem 0.625rem no-repeat,
+        linear-gradient(#F7D54A, #F7D54A) 0 50% / calc(50% - 0.625rem) 1px no-repeat,
+        linear-gradient(#F7D54A, #F7D54A) 100% 50% / calc(50% - 0.625rem) 1px no-repeat;
 }
 
 footer.cms-content h3 {
@@ -251,14 +257,15 @@ footer.cms-content .cards .cms-text :is(p, li) {
 }
 
 footer.cms-content .cards .title {
-    display: inline-block;
+    display: block;
     margin-bottom: 1rem;
-    padding: 0.2rem 0.8rem;
-    border-radius: 999rem;
-    color: #14286B;
-    background: #F7D54A;
-    font-size: 0.85rem;
-    letter-spacing: 0.08em;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid #FFFFFF33;
+    color: #F7D54A;
+    font-family: var(--pico-font-family-sans-serif);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
     text-transform: uppercase;
 }
 
@@ -288,7 +295,7 @@ footer.cms-content a:visited {
 footer.cms-content a:hover,
 footer.cms-content a:focus-visible {
     color: #FFFFFF;
-    text-decoration: underline 0.2em #F7D54A;
+    text-decoration: underline 1px #F7D54A;
     text-underline-offset: 0.3em;
 }
 
@@ -296,9 +303,9 @@ footer.bottom {
     margin: 0;
     color: #B8C4EC;
     background: #0E1D52;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
     text-transform: uppercase;
 }
 
@@ -329,8 +336,8 @@ footer.bottom .container {
 
 .cms-content th {
     color: var(--pico-contrast);
-    font-size: 0.8rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
     text-transform: uppercase;
 }

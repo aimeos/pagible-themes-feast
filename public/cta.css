@@ -1,10 +1,10 @@
 /**
- * Feast Theme - Call to action as a cobalt and white striped awning with a lemon card
+ * Feast Theme - Call to action as a finely framed lemon card on cobalt pinstripes
  * @license MIT, https://opensource.org/license/MIT
  */
 
 .cms-content[data-section] > div.cta:not(.hero) {
-    background: repeating-linear-gradient(90deg, #1E44B8 0 3rem, #2A52C9 3rem 6rem);
+    background: repeating-linear-gradient(90deg, #3A5CC6 0 1px, #1E44B8 1px 1.25rem);
 }
 
 .cta .container {
@@ -13,11 +13,9 @@
     padding: clamp(3.5rem, 8vw, 5.5rem) min(7vw, 5rem);
     color: #14286B;
     background: #F7D54A;
+    outline: 1px solid #14286B;
+    outline-offset: -0.875rem;
     text-align: center;
-    mask:
-        radial-gradient(circle closest-side, #000000 96%, #00000000) 0 0 / 2rem 2rem round no-repeat,
-        radial-gradient(circle closest-side, #000000 96%, #00000000) 0 100% / 2rem 2rem round no-repeat,
-        linear-gradient(#000000, #000000) 0 50% / 100% calc(100% - 2rem) no-repeat;
 }
 
 .cta .title {
@@ -31,7 +29,10 @@
 }
 
 .cta .title::after {
-    background: radial-gradient(circle closest-side, #1E44B8 92%, #00000000) 0 0 / 1.3125rem 0.75rem repeat-x;
+    background:
+        radial-gradient(circle closest-side, #FFFFFF 55%, #14286B 60% 80%, #00000000 88%) 50% 50% / 0.625rem 0.625rem no-repeat,
+        linear-gradient(#14286B, #14286B) 0 50% / calc(50% - 0.625rem) 1px no-repeat,
+        linear-gradient(#14286B, #14286B) 100% 50% / calc(50% - 0.625rem) 1px no-repeat;
 }
 
 .cta .cms-text {

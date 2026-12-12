@@ -1,5 +1,5 @@
 /**
- * Feast Theme - Testimonials as scalloped notes with a lemon quote mark
+ * Feast Theme - Testimonials as finely bordered notes with a serif quote mark
  * @license MIT, https://opensource.org/license/MIT
  */
 
@@ -15,12 +15,9 @@
     align-items: center;
     margin: 0;
     padding: 2.75rem 2rem 2.5rem;
+    border: 1px solid var(--pico-muted-border-color);
     background: var(--pico-card-background-color);
     text-align: center;
-    mask:
-        radial-gradient(circle closest-side, #000000 96%, #00000000) 0 0 / 1.25rem 1.25rem round no-repeat,
-        radial-gradient(circle closest-side, #000000 96%, #00000000) 0 100% / 1.25rem 1.25rem round no-repeat,
-        linear-gradient(#000000, #000000) 0 50% / 100% calc(100% - 1.25rem) no-repeat;
 }
 
 .testimonial-item blockquote {
@@ -39,17 +36,14 @@
     content: "\201C";
     content: "\201C" / "";
     display: block;
-    width: 3rem;
-    height: 3rem;
-    margin: 0 auto 1.25rem;
-    border-radius: 50%;
-    color: var(--pico-secondary-inverse);
-    background: var(--pico-secondary);
-    font-family: var(--pico-font-family-display);
-    font-size: 3rem;
+    height: 2.5rem;
+    margin: 0 auto 1rem;
+    color: var(--pico-primary);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 4rem;
     font-style: normal;
-    font-weight: 800;
-    line-height: 1.2;
+    font-weight: 400;
+    line-height: 1;
 }
 
 .testimonial-item figcaption {
@@ -64,8 +58,8 @@
     width: 3.75rem;
     height: 3.75rem;
     border-radius: 50%;
-    outline: 0.1875rem solid var(--pico-secondary);
-    outline-offset: 0.15rem;
+    outline: 1px solid var(--pico-primary);
+    outline-offset: 0.25rem;
     object-fit: cover;
 }
 
@@ -77,9 +71,9 @@
 
 .testimonial-item .name {
     color: var(--pico-contrast);
-    font-size: 0.85rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
     text-transform: uppercase;
 }
 

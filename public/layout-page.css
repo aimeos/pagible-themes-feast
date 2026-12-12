@@ -11,17 +11,17 @@
     padding: 0;
 }
 
-/* Alternate white and blue gingham tablecloth sections */
+/* Alternate white sections and sections on fine pinstriped linen */
 
 .cms-content[data-section=main] > :nth-child(odd):not(.hero) {
-    --pico-card-background-color: var(--pico-muted-background-color);
     background: var(--pico-background-color);
 }
 
 .cms-content[data-section=main] > :nth-child(even):not(.hero) {
+    border-block: 1px solid var(--pico-muted-border-color);
     background:
-        conic-gradient(var(--pico-muted-background-color) 0 25%, var(--pico-background-color) 0 50%, var(--pico-muted-background-color) 0 75%, var(--pico-muted-border-color) 0)
-        0 0 / 3rem 3rem;
+        repeating-linear-gradient(90deg, var(--pico-muted-border-color) 0 1px, #00000000 1px 1.25rem)
+        var(--pico-card-sectioning-background-color);
 }
 
 .cms-content > :last-child:not(.hero) {
