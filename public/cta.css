@@ -1,10 +1,10 @@
 /**
- * Feast Theme - Call to action as a finely framed ivory card on champagne gold pinstripes
+ * Feast Theme - Call to action as a finely framed ivory card on champagne gold
  * @license MIT, https://opensource.org/license/MIT
  */
 
 .cms-content[data-section] > div.cta:not(.hero) {
-    background: repeating-linear-gradient(90deg, #C9AE7C 0 1px, #BC9D63 1px 1.25rem);
+    background: #C2A46B;
 }
 
 .cta .container {

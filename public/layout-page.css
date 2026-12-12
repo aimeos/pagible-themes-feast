@@ -11,7 +11,7 @@
     padding: 0;
 }
 
-/* Alternate white sections and sections on fine pinstriped linen */
+/* Alternate ivory and beige sections between hairlines */
 
 .cms-content[data-section=main] > :nth-child(odd):not(.hero) {
     background: var(--pico-background-color);
@@ -19,9 +19,7 @@
 
 .cms-content[data-section=main] > :nth-child(even):not(.hero) {
     border-block: 1px solid var(--pico-muted-border-color);
-    background:
-        repeating-linear-gradient(90deg, var(--pico-muted-border-color) 0 1px, #00000000 1px 1.25rem)
-        var(--pico-card-sectioning-background-color);
+    background: var(--pico-card-sectioning-background-color);
 }
 
 .cms-content > :last-child:not(.hero) {

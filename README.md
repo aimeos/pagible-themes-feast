@@ -1,6 +1,6 @@
 # Feast Theme
 
-Elegant wedding and event catering design in ivory, champagne and antique gold with serif headlines, fine double lines and frames, pinstriped sections, a full width hero photo, menu cards and dietary markers for [PagibleAI CMS](https://pagible.com).
+Elegant wedding and event catering design in ivory, champagne and antique gold with serif headlines, fine double lines and frames, alternating beige sections, a full width hero photo, menu cards and dietary markers for [PagibleAI CMS](https://pagible.com).
 
 This package is part of the [PagibleAI CMS monorepo](https://github.com/aimeos/pagible).
 
@@ -15,11 +15,11 @@ Select *Feast* as **Theme** in the page properties of the root page; new subpage
 
 ## Design
 
-- **Style**: A fine printed menu card with hairline borders, inner double frames, pinstriped sections and a single champagne bead as ornament
+- **Style**: A fine printed menu card with hairline borders, inner double frames, alternating ivory and beige sections and a single champagne bead as ornament
 - **Palette**: Ivory (`#FBF8F2`), beige (`#F3ECE0`), champagne (`#D9C49F`), antique gold (`#8A6A30`) and espresso (`#2F2620`); dark mode turns into a candlelit espresso
 - **Typography**: Classic Didone serif headlines with italic gold accents and small letterspaced uppercase labels
 - **Header**: Sticky header with a fine double rule, letterspaced uppercase menu, phone link and an outlined last menu item
-- **Elements**: Full width hero photo with a framed text card, double framed course menu cards with outlined diet badges, bordered pricing packages, timelines with double rings, a framed ivory call to action on champagne gold pinstripes and an espresso footer
+- **Elements**: Full width hero photo with a framed text card, double framed course menu cards with outlined diet badges, bordered pricing packages, timelines with double rings, a framed ivory call to action on champagne gold and an espresso footer
 - **Motion**: Gentle image zooms only with `prefers-reduced-motion: no-preference`
 - **CSS framework**: Pico CSS with `--pico-*` custom property overrides
 

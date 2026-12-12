@@ -553,12 +553,37 @@ class FeastDemo extends AbstractDemo
             $svg = <<<'SVG'
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 92" role="img" aria-labelledby="title desc">
   <title id="title">Tafel &amp; Thyme logo</title>
-  <desc id="desc">Tafel &amp; Thyme serif wordmark beside a monogram in a fine double gold ring</desc>
-  <style>@media (prefers-color-scheme: dark) { .ink { fill: #F6EFE3 } .gold { fill: #D4B57A } .ring { stroke: #D4B57A } }</style>
+  <desc id="desc">Tafel &amp; Thyme serif wordmark beside a finely drawn serving cloche crowned by two thyme sprigs</desc>
+  <style>@media (prefers-color-scheme: dark) { .ink { fill: #F6EFE3 } .gold, .leaf { fill: #D4B57A } .line { stroke: #D4B57A } }</style>
   <g fill="none" fill-rule="evenodd">
-    <circle class="ring" cx="40" cy="46" r="34" stroke="#A8854A" stroke-width="1"/>
-    <circle class="ring" cx="40" cy="46" r="30" stroke="#A8854A" stroke-width="0.5"/>
-    <text class="gold" x="40" y="54" fill="#8A6A30" font-family="Didot, Bodoni 72, Georgia, Times New Roman, serif" font-size="24" font-style="italic" text-anchor="middle">T&amp;T</text>
+    <path class="line" d="M15 63a25 25 0 0 1 50 0" stroke="#A8854A" stroke-width="2.2"/>
+    <path class="line" d="M21 58a19 19 0 0 1 9-12" stroke="#A8854A" stroke-width="1.2" stroke-linecap="round"/>
+    <circle class="line" cx="40" cy="35" r="2.8" stroke="#A8854A" stroke-width="1.8"/>
+    <path class="line" d="M8 66h64M17 71h46" stroke="#A8854A" stroke-width="2" stroke-linecap="round"/>
+    <path class="line" d="M40 30Q33 22 23 12" stroke="#A8854A" stroke-width="1.5" stroke-linecap="round"/>
+    <ellipse class="leaf" cx="32.43" cy="25.16" rx="3.10" ry="1.35" transform="rotate(-182.6 32.43 25.16)" fill="#A8854A"/>
+    <ellipse class="leaf" cx="35.93" cy="21.95" rx="3.10" ry="1.35" transform="rotate(-82.6 35.93 21.95)" fill="#A8854A"/>
+    <ellipse class="leaf" cx="29.87" cy="22.02" rx="2.73" ry="1.19" transform="rotate(-183.3 29.87 22.02)" fill="#A8854A"/>
+    <ellipse class="leaf" cx="32.91" cy="19.15" rx="2.73" ry="1.19" transform="rotate(-83.3 32.91 19.15)" fill="#A8854A"/>
+    <ellipse class="leaf" cx="27.46" cy="19.10" rx="2.36" ry="1.03" transform="rotate(-183.9 27.46 19.10)" fill="#A8854A"/>
+    <ellipse class="leaf" cx="30.06" cy="16.60" rx="2.36" ry="1.03" transform="rotate(-83.9 30.06 16.60)" fill="#A8854A"/>
+    <ellipse class="leaf" cx="25.28" cy="16.45" rx="1.98" ry="0.86" transform="rotate(-184.3 25.28 16.45)" fill="#A8854A"/>
+    <ellipse class="leaf" cx="27.45" cy="14.33" rx="1.98" ry="0.86" transform="rotate(-84.3 27.45 14.33)" fill="#A8854A"/>
+    <ellipse class="leaf" cx="23.36" cy="14.11" rx="1.61" ry="0.70" transform="rotate(-184.7 23.36 14.11)" fill="#A8854A"/>
+    <ellipse class="leaf" cx="25.12" cy="12.37" rx="1.61" ry="0.70" transform="rotate(-84.7 25.12 12.37)" fill="#A8854A"/>
+    <ellipse class="leaf" cx="21.73" cy="10.73" rx="2.4" ry="1.2" transform="rotate(-135.0 21.73 10.73)" fill="#A8854A"/>
+    <path class="line" d="M40 30Q47 22 57 12" stroke="#A8854A" stroke-width="1.5" stroke-linecap="round"/>
+    <ellipse class="leaf" cx="44.07" cy="21.95" rx="3.10" ry="1.35" transform="rotate(-97.4 44.07 21.95)" fill="#A8854A"/>
+    <ellipse class="leaf" cx="47.57" cy="25.16" rx="3.10" ry="1.35" transform="rotate(2.6 47.57 25.16)" fill="#A8854A"/>
+    <ellipse class="leaf" cx="47.09" cy="19.15" rx="2.73" ry="1.19" transform="rotate(-96.7 47.09 19.15)" fill="#A8854A"/>
+    <ellipse class="leaf" cx="50.13" cy="22.02" rx="2.73" ry="1.19" transform="rotate(3.3 50.13 22.02)" fill="#A8854A"/>
+    <ellipse class="leaf" cx="49.94" cy="16.60" rx="2.36" ry="1.03" transform="rotate(-96.1 49.94 16.60)" fill="#A8854A"/>
+    <ellipse class="leaf" cx="52.54" cy="19.10" rx="2.36" ry="1.03" transform="rotate(3.9 52.54 19.10)" fill="#A8854A"/>
+    <ellipse class="leaf" cx="52.55" cy="14.33" rx="1.98" ry="0.86" transform="rotate(-95.7 52.55 14.33)" fill="#A8854A"/>
+    <ellipse class="leaf" cx="54.72" cy="16.45" rx="1.98" ry="0.86" transform="rotate(4.3 54.72 16.45)" fill="#A8854A"/>
+    <ellipse class="leaf" cx="54.88" cy="12.37" rx="1.61" ry="0.70" transform="rotate(-95.3 54.88 12.37)" fill="#A8854A"/>
+    <ellipse class="leaf" cx="56.64" cy="14.11" rx="1.61" ry="0.70" transform="rotate(4.7 56.64 14.11)" fill="#A8854A"/>
+    <ellipse class="leaf" cx="58.27" cy="10.73" rx="2.4" ry="1.2" transform="rotate(-45.0 58.27 10.73)" fill="#A8854A"/>
     <text x="90" y="56" font-size="36" font-family="Didot, Bodoni 72, Georgia, Times New Roman, serif"><tspan class="ink" fill="#2F2620">Tafel</tspan><tspan class="gold" fill="#8A6A30" font-style="italic"> &amp; Thyme</tspan></text>
     <text class="gold" x="92" y="78" fill="#8A6A30" font-family="Gill Sans, Trebuchet MS, sans-serif" font-size="11" font-weight="600" letter-spacing="4.5">EVENT CATERING · MUNICH</text>
   </g>
@@ -569,7 +594,7 @@ SVG;
                 $svg,
                 'tafel-thyme-logo.svg',
                 'Tafel & Thyme logo',
-                'Tafel & Thyme serif wordmark beside a monogram in a fine double gold ring',
+                'Tafel & Thyme serif wordmark beside a finely drawn serving cloche crowned by two thyme sprigs',
                 true,
             );
         }
